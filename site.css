@@ -10,7 +10,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 html[data-l="it"] body [lang="en"], html[data-l="en"] body [lang="it"]{display:none!important}
 a{color:var(--acc)} a:hover{color:var(--acc2)}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 
 /* header */
