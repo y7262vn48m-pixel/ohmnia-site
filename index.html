@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ohmnia Sim — circuit simulator with H(s), SPICE and Arduino</title>
+<meta name="t-it" content="Ohmnia Sim — simulatore di circuiti con H(s), SPICE e Arduino"><meta name="t-en" content="Ohmnia Sim — circuit simulator with H(s), SPICE and Arduino">
+<meta name="description" content="Circuit simulator for iPhone, iPad and Mac: transfer function H(s), SPICE analyses and cycle-accurate Arduino co-simulation.">
+<meta name="theme-color" content="#07130d">
+<meta property="og:title" content="Ohmnia Sim — circuit simulator with H(s), SPICE and Arduino">
+<meta property="og:description" content="Circuit simulator for iPhone, iPad and Mac: transfer function H(s), SPICE analyses and cycle-accurate Arduino co-simulation.">
+<meta property="og:image" content="assets/img/bode.webp">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+(function(){var k='ohmnia-site-lang',d=document.documentElement,l;
+try{l=localStorage.getItem(k)}catch(e){}
+if(!l){l=(navigator.language||'en').toLowerCase().indexOf('it')===0?'it':'en'}
+d.setAttribute('data-l',l);d.lang=l;
+window.setLang=function(x){d.setAttribute('data-l',x);d.lang=x;try{localStorage.setItem(k,x)}catch(e){}
+document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===x)});
+var t=document.querySelector('meta[name="t-'+x+'"]');if(t)document.title=t.content;};
+document.addEventListener('DOMContentLoaded',function(){setLang(d.getAttribute('data-l'))});})();
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/mark.svg" alt=""><span>Ohmnia <b>Sim</b></span></a>
+  <nav class="nav"><a href="index.html" class=opt aria-current=page><span lang="it">Prodotto</span><span lang="en">Product</span></a><a href="pricing.html"><span lang="it">Prezzi</span><span lang="en">Pricing</span></a><a href="support.html" class=opt><span lang="it">Supporto</span><span lang="en">Support</span></a>
+    <div class="lang" role="group" aria-label="Language"><button data-l="it" onclick="setLang('it')">IT</button><button data-l="en" onclick="setLang('en')">EN</button></div>
+  </nav>
+</div></header>
+<main>
+
+<div class="wrap hero">
+  <span class="eyebrow">iPhone · iPad · Mac · Web</span>
+  <h1><span lang="it">Dal filtro RC all’<em>Arduino</em>.<br>Un solo simulatore.</span><span lang="en">From RC filters to <em>Arduino</em>.<br>One simulator.</span></h1>
+  <p class="lead"><span lang="it">Ohmnia Sim unisce l’analisi SPICE, la funzione di trasferimento H(s) e la co-simulazione di firmware e circuito. Disegni lo schema, premi Simula e vedi Bode, poli e zeri, forme d’onda e il tuo sketch Arduino che muove motori e accende display.</span><span lang="en">Ohmnia Sim brings SPICE analysis, the H(s) transfer function and firmware-plus-circuit co-simulation together. Draw the schematic, press Simulate, and see Bode plots, poles and zeros, waveforms and your Arduino sketch driving motors and displays.</span></p>
+  <div class="cta">
+    <a class="btn primary" href="mailto:antonino.maresca@hotmail.it?subject=Ohmnia%20Sim%20launch"><span lang="it">Avvisami al lancio</span><span lang="en">Notify me at launch</span></a>
+    <a class="btn" href="pricing.html"><span lang="it">Free e Pro</span><span lang="en">Free and Pro</span> →</a>
+  </div>
+  <p class="note"><span lang="it">In arrivo sull’App Store per iPhone, iPad e Mac.</span><span lang="en">Coming soon to the App Store for iPhone, iPad and Mac.</span></p>
+  <div class="shot"><img src="assets/img/bode.webp" width="1600" height="1000" alt="Ohmnia Sim: MFB band-pass filter with its Bode plot"></div>
+</div>
+
+<section class="band"><div class="wrap stats">
+  <div><b>86</b><span><span lang="it">circuiti di esempio pronti</span><span lang="en">ready-made example circuits</span></span></div>
+  <div><b><span lang="it">≤ 0,01 dB</span><span lang="en">≤ 0.01 dB</span></b><span><span lang="it">scarto da ngspice sugli esempi AC</span><span lang="en">deviation from ngspice on AC examples</span></span></div>
+  <div><b>22</b><span><span lang="it">periferiche maker per Arduino</span><span lang="en">maker peripherals for Arduino</span></span></div>
+  <div><b>6</b><span><span lang="it">lingue: IT, EN, FR, DE, JA, ZH</span><span lang="en">languages: EN, IT, FR, DE, JA, ZH</span></span></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2><span lang="it">Tutto quello che serve a chi progetta</span><span lang="en">Everything a designer needs</span></h2>
+  <p class="sub"><span lang="it">Pensato da un ingegnere elettronico per chi studia, insegna e progetta: niente installazioni, niente account, i calcoli girano sul tuo dispositivo.</span><span lang="en">Built by an electronics engineer for people who study, teach and design: no installs, no account, and every calculation runs on your device.</span></p>
+  <div class="grid">
+    <div class="card"><span class="ico">H(s)</span><h3><span lang="it">Funzione di trasferimento</span><span lang="en">Transfer function</span></h3>
+      <p><span lang="it">H(s) = Vout/Vin con poli e zeri, Bode, Nyquist, Nichols, Smith, risposta al gradino e all’impulso.</span><span lang="en">H(s) = Vout/Vin with poles and zeros, Bode, Nyquist, Nichols, Smith, step and impulse response.</span></p></div>
+    <div class="card"><span class="ico">.tran .dc .ac</span><h3><span lang="it">Analisi come in SPICE</span><span lang="en">SPICE-style analyses</span></h3>
+      <p><span lang="it">Punto di lavoro, transitorio, DC annidata, rumore, .tf, .step, FRA. Modelli Gummel-Poon, VDMOS, JFET e sottocircuiti.</span><span lang="en">Operating point, transient, nested DC, noise, .tf, .step, FRA. Gummel-Poon, VDMOS and JFET models plus subcircuits.</span></p></div>
+    <div class="card"><span class="ico">ATmega328P</span><h3><span lang="it">Arduino ciclo per ciclo</span><span lang="en">Cycle-accurate Arduino</span></h3>
+      <p><span lang="it">Carichi il .hex del tuo sketch e il microcontrollore gira insieme al circuito analogico: PWM, ADC, UART, I2C, SPI, interrupt.</span><span lang="en">Load your sketch’s .hex and the microcontroller runs together with the analog circuit: PWM, ADC, UART, I2C, SPI, interrupts.</span></p></div>
+    <div class="card"><span class="ico">⚙ ↻</span><h3><span lang="it">Motori e periferiche</span><span lang="en">Motors and peripherals</span></h3>
+      <p><span lang="it">Motori DC, BLDC e passo-passo, servo, driver A4988, LCD, OLED, NeoPixel, sensori: animati e interattivi durante la simulazione.</span><span lang="en">DC, BLDC and stepper motors, servos, A4988 drivers, LCDs, OLEDs, NeoPixels, sensors: animated and interactive while simulating.</span></p></div>
+    <div class="card"><span class="ico">∿ ⎍</span><h3><span lang="it">Strumenti virtuali</span><span lang="en">Virtual instruments</span></h3>
+      <p><span lang="it">Oscilloscopio a 4 canali, analizzatore logico a 8 canali e terminale seriale in finestre mobili.</span><span lang="en">4-channel oscilloscope, 8-channel logic analyzer and serial terminal in floating windows.</span></p></div>
+    <div class="card"><span class="ico">.asc .lib</span><h3><span lang="it">Compatibile con i tuoi file</span><span lang="en">Works with your files</span></h3>
+      <p><span lang="it">Importa schemi LTspice .asc e librerie .model/.subckt, esporta la netlist SPICE.</span><span lang="en">Import LTspice .asc schematics and .model/.subckt libraries, export the SPICE netlist.</span></p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap split">
+  <div>
+    <h2><span lang="it">Il firmware vede il circuito vero</span><span lang="en">Your firmware sees a real circuit</span></h2>
+    <p class="sub" style="margin-bottom:0"><span lang="it">Gli esempi «Arduino per maker» usano sketch veri compilati come nell’IDE, con le librerie originali.</span><span lang="en">The “Arduino for makers” examples use real sketches compiled as in the IDE, with the original libraries.</span></p>
+    <ul class="ticks">
+      <li><span lang="it"><b>Stazione meteo</b>: DHT22 e OLED SSD1306</span><span lang="en"><b>Weather station</b>: DHT22 and SSD1306 OLED</span></li>
+      <li><span lang="it"><b>Sensore di parcheggio</b>: HC-SR04, LCD I2C e cicalino</span><span lang="en"><b>Parking sensor</b>: HC-SR04, I2C LCD and buzzer</span></li>
+      <li><span lang="it"><b>Serratura a codice</b>: tastierino 4×4 e relè</span><span lang="en"><b>Code lock</b>: 4×4 keypad and relay</span></li>
+      <li><span lang="it"><b>NEMA 17 con A4988</b> a ¼ di passo</span><span lang="en"><b>NEMA 17 with A4988</b> at ¼ step</span></li>
+    </ul>
+  </div>
+  <div class="shot"><img src="assets/img/arduino.webp" width="1200" height="481" loading="lazy" alt="Arduino weather station simulated in Ohmnia Sim"></div>
+</div></section>
+
+<section><div class="wrap split rev">
+  <div>
+    <h2><span lang="it">Tocca, trascina, ascolta</span><span lang="en">Touch, drag, listen</span></h2>
+    <p class="sub" style="margin-bottom:0"><span lang="it">Durante la simulazione premi i pulsanti, giri il potenziometro, avvicini l’ostacolo al sensore a ultrasuoni e senti il cicalino. Funziona con mouse, dito e Apple Pencil.</span><span lang="en">While it runs, press buttons, turn the potentiometer, move the obstacle in front of the ultrasonic sensor and hear the buzzer. Works with mouse, finger and Apple Pencil.</span></p>
+  </div>
+  <div class="shot"><img src="assets/img/parking.webp" width="1200" height="521" loading="lazy" alt="Parking sensor with HC-SR04 and LCD in Ohmnia Sim"></div>
+</div></section>
+
+<section class="band"><div class="wrap" style="text-align:center">
+  <h2><span lang="it">Inizia gratis, passa a Pro quando ti serve</span><span lang="en">Start free, go Pro when you need it</span></h2>
+  <p class="sub" style="margin:0 auto 26px"><span lang="it">La versione Free copre l’analisi dei circuiti analogici. Pro aggiunge microcontrollori, periferiche e strumenti.</span><span lang="en">The Free version covers analog circuit analysis. Pro adds microcontrollers, peripherals and instruments.</span></p>
+  <a class="btn primary" href="pricing.html"><span lang="it">Confronta i piani</span><span lang="en">Compare plans</span> →</a>
+</div></section>
+
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Antonino Maresca · Ohmnia Sim</span>
+  <nav>
+    <a href="pricing.html"><span lang="it">Prezzi</span><span lang="en">Pricing</span></a>
+    <a href="support.html"><span lang="it">Supporto</span><span lang="en">Support</span></a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html"><span lang="it">Termini</span><span lang="en">Terms</span></a>
+    <a href="mailto:antonino.maresca@hotmail.it"><span lang="it">Contatti</span><span lang="en">Contact</span></a>
+  </nav>
+</div></footer>
+</body>
+</html>

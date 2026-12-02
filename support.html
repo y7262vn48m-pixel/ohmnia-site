@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support — Ohmnia Sim</title>
+<meta name="t-it" content="Supporto — Ohmnia Sim"><meta name="t-en" content="Support — Ohmnia Sim">
+<meta name="description" content="Help and contact for Ohmnia Sim.">
+<meta name="theme-color" content="#07130d">
+<meta property="og:title" content="Support — Ohmnia Sim">
+<meta property="og:description" content="Help and contact for Ohmnia Sim.">
+<meta property="og:image" content="assets/img/bode.webp">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+(function(){var k='ohmnia-site-lang',d=document.documentElement,l;
+try{l=localStorage.getItem(k)}catch(e){}
+if(!l){l=(navigator.language||'en').toLowerCase().indexOf('it')===0?'it':'en'}
+d.setAttribute('data-l',l);d.lang=l;
+window.setLang=function(x){d.setAttribute('data-l',x);d.lang=x;try{localStorage.setItem(k,x)}catch(e){}
+document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===x)});
+var t=document.querySelector('meta[name="t-'+x+'"]');if(t)document.title=t.content;};
+document.addEventListener('DOMContentLoaded',function(){setLang(d.getAttribute('data-l'))});})();
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/mark.svg" alt=""><span>Ohmnia <b>Sim</b></span></a>
+  <nav class="nav"><a href="index.html" class=opt><span lang="it">Prodotto</span><span lang="en">Product</span></a><a href="pricing.html"><span lang="it">Prezzi</span><span lang="en">Pricing</span></a><a href="support.html" class=opt aria-current=page><span lang="it">Supporto</span><span lang="en">Support</span></a>
+    <div class="lang" role="group" aria-label="Language"><button data-l="it" onclick="setLang('it')">IT</button><button data-l="en" onclick="setLang('en')">EN</button></div>
+  </nav>
+</div></header>
+<main>
+
+<div class="wrap prose">
+  <h1><span lang="it">Supporto</span><span lang="en">Support</span></h1>
+  <p class="upd"><span lang="it">Ti rispondiamo di solito entro 2 giorni lavorativi.</span><span lang="en">We usually reply within 2 business days.</span></p>
+  <div class="card" style="margin-bottom:28px">
+    <h3><span lang="it">Scrivici</span><span lang="en">Write to us</span></h3>
+    <p><span lang="it">Email:</span><span lang="en">Email:</span> <a href="mailto:antonino.maresca@hotmail.it?subject=Ohmnia%20Sim%20support">antonino.maresca@hotmail.it</a></p>
+    <p style="margin-top:8px"><span lang="it">Indica il dispositivo, la versione dell’app (la trovi nella guida, tasto ?) e, se puoi, allega lo schema salvato (.json) o un’immagine del problema.</span><span lang="en">Please include your device, the app version (shown in the guide, ? button) and, if possible, attach the saved schematic (.json) or a screenshot.</span></p>
+  </div>
+
+  <h2><span lang="it">Domande frequenti</span><span lang="en">Frequently asked questions</span></h2>
+  <div lang="it">
+  <details><summary>Serve una connessione a internet?</summary><p>No. Ohmnia Sim fa tutti i calcoli sul tuo dispositivo e funziona anche offline.</p></details>
+  <details><summary>Dove vengono salvati i miei schemi?</summary><p>Sul tuo dispositivo, o nei file che scegli tu (per esempio in iCloud Drive). Non abbiamo server che ricevono i tuoi progetti.</p></details>
+  <details><summary>Ho comprato Pro su iPhone: vale anche su iPad e Mac?</summary><p>Sì. Usa lo stesso Account Apple e tocca «Ripristina acquisti» nella schermata Pro.</p></details>
+  <details><summary>Come annullo l’abbonamento?</summary><p>Da Impostazioni › [il tuo nome] › Abbonamenti su iPhone e iPad, o da App Store › il tuo profilo › Abbonamenti su Mac. Pro resta attivo fino alla fine del periodo già pagato.</p></details>
+  <details><summary>Come chiedo un rimborso?</summary><p>Gli acquisti su App Store sono rimborsati da Apple: vai su reportaproblem.apple.com e scegli l’acquisto. Se hai problemi scrivici e ti aiutiamo.</p></details>
+  <details><summary>Come carico il mio sketch Arduino?</summary><p>Compila lo sketch nell’Arduino IDE con «Esporta binario compilato», poi apri il file .hex dalle proprietà del microcontrollore nello schema.</p></details>
+  <details><summary>I risultati coincidono con LTspice o ngspice?</summary><p>Sugli esempi di analisi AC lo scarto rispetto a ngspice è inferiore a 0,01 dB. I modelli delle periferiche maker sono comportamentali: verifica sempre i progetti reali con prove di laboratorio.</p></details>
+  <details><summary>Avete licenze per scuole?</summary><p>Sì, scrivici indicando la scuola e il numero di studenti.</p></details>
+  </div>
+<div lang="en">
+  <details><summary>Do I need an internet connection?</summary><p>No. Ohmnia Sim runs every calculation on your device and works offline.</p></details>
+  <details><summary>Where are my schematics stored?</summary><p>On your device, or in the files you choose (for example in iCloud Drive). We have no servers that receive your projects.</p></details>
+  <details><summary>I bought Pro on iPhone: does it work on iPad and Mac too?</summary><p>Yes. Use the same Apple Account and tap “Restore purchases” on the Pro screen.</p></details>
+  <details><summary>How do I cancel my subscription?</summary><p>On iPhone and iPad go to Settings › [your name] › Subscriptions; on Mac, App Store › your profile › Subscriptions. Pro stays active until the end of the period you already paid for.</p></details>
+  <details><summary>How do I get a refund?</summary><p>App Store purchases are refunded by Apple: go to reportaproblem.apple.com and select the purchase. If you run into trouble, write to us and we will help.</p></details>
+  <details><summary>How do I load my Arduino sketch?</summary><p>Compile the sketch in the Arduino IDE with “Export compiled binary”, then open the .hex file from the microcontroller’s properties in the schematic.</p></details>
+  <details><summary>Do results match LTspice or ngspice?</summary><p>On the AC analysis examples the deviation from ngspice is below 0.01 dB. Maker peripheral models are behavioural: always verify real designs on the bench.</p></details>
+  <details><summary>Do you offer school licences?</summary><p>Yes, write to us with your school and the number of students.</p></details>
+  </div>
+</div>
+
+</main>
+<footer><div class="wrap">
+  <span>© 2026 Antonino Maresca · Ohmnia Sim</span>
+  <nav>
+    <a href="pricing.html"><span lang="it">Prezzi</span><span lang="en">Pricing</span></a>
+    <a href="support.html"><span lang="it">Supporto</span><span lang="en">Support</span></a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html"><span lang="it">Termini</span><span lang="en">Terms</span></a>
+    <a href="mailto:antonino.maresca@hotmail.it"><span lang="it">Contatti</span><span lang="en">Contact</span></a>
+  </nav>
+</div></footer>
+</body>
+</html>
